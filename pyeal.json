@@ -1,0 +1,5 @@
+{
+  "type": "maya-plugin", 
+  "exec_script": "import main;main.show()",
+  "name": "VirusKiller_251022"
+}
